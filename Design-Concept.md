@@ -18,4 +18,4 @@ Figure 2 - Example of wayfinding experience in a museum.
 
 Figure 3 - Example of augmented reality to view the inside of an artefact. 
 
-A large proportion of visitors to major museums are foreigners visiting from outside the country. Therefore _Inside Out _ leverages this already engaged group of visitors by ensuring their visit to the museum is fully multilingual with translated content. Also, with accessibility in mind, especially for older adults, all rich media is transcribed and subtitled, together with the inclusion of accessibility features within the application to enable the adjustment of text size and contrast. 
+A large proportion of visitors to major museums are foreigners visiting from outside the country. Therefore _Inside Out_ leverages this already engaged group of visitors by ensuring their visit to the museum is fully multilingual with translated content. Also, with accessibility in mind, especially for older adults, all rich media is transcribed and subtitled, together with the inclusion of accessibility features within the application to enable the adjustment of text size and contrast. 
