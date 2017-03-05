@@ -7,7 +7,7 @@ _Krzysiek, male, 17_
 * Heavy user of latest iPhone and bluetooth speaker (bought by his parents)
 * Tech-savvy
 
-![](http://i.imgur.com/hB0DOqL.jpg)
+![](https://github.com/neilies/inside-out/blob/master/photo/Persona%20-%20Krzysiek.jpg)
 
 **Older Adults**
 
@@ -17,7 +17,7 @@ _Halina, female, 67_
 * No hearing problems 
 * Loves classical music
 
-![](http://i.imgur.com/JBORcTC.jpg)
+![](https://github.com/neilies/inside-out/blob/master/photo/Persona%20-%20Halina.jpg)
 
 **Foreigner - (non Polish speaker - tourist)**
 
@@ -27,5 +27,4 @@ _Raul from Spain, 33_
 * Knows little English and no Polish
 * Football fan
 
-![](http://i.imgur.com/SpnEJug.jpg)
-
+![](https://github.com/neilies/inside-out/blob/master/photo/Persona%20-%20Raul.jpg)
