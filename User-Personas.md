@@ -6,3 +6,20 @@ _Krzysiek, male, 17_
 * Frequent user of Tinder
 * Heavy user of latest iPhone and bluetooth speaker (bought by his parents)
 * Tech-savvy
+
+**Older Adults **
+
+_Halina, female, 67_
+* Retired and active grandmother
+* Use glasses for reading, 
+* No hearing problems 
+* Loves classical music
+
+**Foreigner - (non Polish speaker - tourist)**
+
+_Raul from Spain, 33_
+Is in town to visit his girlfriend
+First time in a Polish museum
+Knows little English and no Polish
+Football fan
+
