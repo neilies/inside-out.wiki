@@ -7,7 +7,7 @@ _Krzysiek, male, 17_
 * Heavy user of latest iPhone and bluetooth speaker (bought by his parents)
 * Tech-savvy
 
-**Older Adults **
+**Older Adults**
 
 _Halina, female, 67_
 * Retired and active grandmother
@@ -18,8 +18,8 @@ _Halina, female, 67_
 **Foreigner - (non Polish speaker - tourist)**
 
 _Raul from Spain, 33_
-Is in town to visit his girlfriend
-First time in a Polish museum
-Knows little English and no Polish
-Football fan
+* Is in town to visit his girlfriend
+* First time in a Polish museum
+* Knows little English and no Polish
+* Football fan
 
