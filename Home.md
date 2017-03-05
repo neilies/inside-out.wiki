@@ -1,4 +1,4 @@
-![](inside-out/photo/Inside Out- Coming Soon.jpg)
+![](https://github.com/neilies/inside-out/blob/master/photo/Inside%20Out-%20Coming%20Soon.jpg)
 
 Welcome to the to the Wiki for the _Inside Out_ application. 
 
