@@ -7,6 +7,8 @@ _Krzysiek, male, 17_
 * Heavy user of latest iPhone and bluetooth speaker (bought by his parents)
 * Tech-savvy
 
+![](http://i.imgur.com/hB0DOqL.jpg)
+
 **Older Adults**
 
 _Halina, female, 67_
@@ -14,6 +16,8 @@ _Halina, female, 67_
 * Use glasses for reading, 
 * No hearing problems 
 * Loves classical music
+
+![](http://i.imgur.com/JBORcTC.jpg)
 
 **Foreigner - (non Polish speaker - tourist)**
 
