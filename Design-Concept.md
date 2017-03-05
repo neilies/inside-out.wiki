@@ -3,17 +3,16 @@ With the aim of attracting these two demographics to a newly opened science muse
 
 A tablet device with _Inside Out_ installed is provided to all visitors over the age of 14 years old, with the option to select a designed path dependant on the demographic of the visitor. So for example, a young student will have a different guided route versus an older adult. This enables them to engage with with the museum and its artefacts in the following ways:
 
-Utilising the camera functionality of the device, through augmented reality visitors are able to view interactive hotspots for artefacts by pointing the tablet in the direction of the object. By activating a hotspot, a visitor is able to view related content such as photographs, videos and text (see figure 2). Also visitors can see inside of objects, for example inside a piece of machinery or anatomy (see figure 3). 
-By using Bluetooth, the application provides wayfinding through the museum on a designated path for that particular visitor (see figure 4). The more the visitor completes the tour, the more they will be rewarded with points that can be shared later.
-Using WiFi capabilities of the device, prominent social networks are integrated within the application so that visitors are able to share their experience by posting directly to their social media profiles.
+Utilising the camera functionality of the device, through augmented reality visitors are able to view interactive hotspots for artefacts by pointing the tablet in the direction of the object. By activating a hotspot, a visitor is able to view related content such as photographs, videos and text (see figure 1). Also visitors can see inside of objects, for example inside a piece of machinery or anatomy (see figure 2). 
+By using Bluetooth, the application provides wayfinding through the museum on a designated path for that particular visitor (see figure 3). The more the visitor completes the tour, the more they will be rewarded with points that can be shared later. Using WiFi capabilities of the device, prominent social networks are integrated within the application so that visitors are able to share their experience by posting directly to their social media profiles.
 
 ![](http://i.imgur.com/7kFjh2Y.gif)
+Figure 1 - Example of augmented reality hotspot activated by touch. 
 
-Figure 2 - Example of augmented reality hotspot activated by touch. 
+![](http://i.imgur.com/pPqK006.gif)
+Figure 2 - Example of wayfinding experience in a museum. 
 
-
-Figure 4 - Example of wayfinding experience in a museum. 
-
+![](http://i.imgur.com/m4Qk3iz.gif)
 Figure 3 - Example of augmented reality to view the inside of an artefact. 
 
 As previously highlighted in an earlier version of the design concept, a large proportion of visitors to major museums are foreigners visiting from outside the country. Therefore _Inside Out _leverages this already engaged group of visitors by ensuring their visit to the museum is fully multilingual with translated content. Also, with accessibility in mind, especially for older adults, all rich media is transcribed and subtitled, together with the inclusion of accessibility features within the application to enable the adjustment of text size and contrast. 
