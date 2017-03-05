@@ -23,3 +23,5 @@ _Raul from Spain, 33_
 * Knows little English and no Polish
 * Football fan
 
+![](http://i.imgur.com/SpnEJug.jpg)
+
