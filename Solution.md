@@ -1,4 +1,4 @@
-* Augmented reality - device provided by museum
+* Augmented reality - device provided by museum.
 * Can create hotspots on artefacts, so that visitors can select specific areas of an object to obtain detailed information. (touch)
 * Augmented reality can help visitors see inside of artefacts, so for example, the inside of a human body, the bone structure of a dinosaur or the mechanics of machinery. 
 * Quick and easy connection to social media accounts so that users can easily document their visit with the use of videos, photos and text. 
@@ -6,7 +6,7 @@
 * Movies, audio, needs to be accessible - through use of subtitles and transcriptions. 
 * Use of maps and wayfinding throughout the museum (or organized and thematic tours). 
 
-**Device features **
+**Device features**
 
 * Camera
 * Touchscreen 
