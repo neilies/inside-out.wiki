@@ -1,0 +1,1 @@
+© by Neil Bates & Tomasz Skorski 2017
