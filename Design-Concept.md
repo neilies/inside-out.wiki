@@ -7,12 +7,15 @@ Utilising the camera functionality of the device, through augmented reality visi
 By using Bluetooth, the application provides wayfinding through the museum on a designated path for that particular visitor (see figure 3). The more the visitor completes the tour, the more they will be rewarded with points that can be shared later. Using WiFi capabilities of the device, prominent social networks are integrated within the application so that visitors are able to share their experience by posting directly to their social media profiles.
 
 ![](http://i.imgur.com/7kFjh2Y.gif)
+
 Figure 1 - Example of augmented reality hotspot activated by touch. 
 
 ![](http://i.imgur.com/pPqK006.gif)
+
 Figure 2 - Example of wayfinding experience in a museum. 
 
 ![](http://i.imgur.com/m4Qk3iz.gif)
+
 Figure 3 - Example of augmented reality to view the inside of an artefact. 
 
-As previously highlighted in an earlier version of the design concept, a large proportion of visitors to major museums are foreigners visiting from outside the country. Therefore _Inside Out _leverages this already engaged group of visitors by ensuring their visit to the museum is fully multilingual with translated content. Also, with accessibility in mind, especially for older adults, all rich media is transcribed and subtitled, together with the inclusion of accessibility features within the application to enable the adjustment of text size and contrast. 
+A large proportion of visitors to major museums are foreigners visiting from outside the country. Therefore _Inside Out _ leverages this already engaged group of visitors by ensuring their visit to the museum is fully multilingual with translated content. Also, with accessibility in mind, especially for older adults, all rich media is transcribed and subtitled, together with the inclusion of accessibility features within the application to enable the adjustment of text size and contrast. 
