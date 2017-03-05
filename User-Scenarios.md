@@ -1,7 +1,9 @@
 ## User Scenario 1
 
 **Persona:** Krzysiek 
+
 **Goal:** Learn more about physics and improve his grades at school
+
 **Motivation:** Get his pocket money back, move on to the next class
 
 Krzysiek (17) is a typical teenager, a student at Nicolaus Copernicus Bilingual School. Like any other teenager he is having his ups and downs. However he loves his Playstation and he cannot live without his iPhone Plus together with his Snapchat and Tinder accounts.
