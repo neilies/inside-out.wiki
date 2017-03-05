@@ -7,6 +7,8 @@ Utilising the camera functionality of the device, through augmented reality visi
 By using Bluetooth, the application provides wayfinding through the museum on a designated path for that particular visitor (see figure 4). The more the visitor completes the tour, the more they will be rewarded with points that can be shared later.
 Using WiFi capabilities of the device, prominent social networks are integrated within the application so that visitors are able to share their experience by posting directly to their social media profiles.
 
+![](http://i.imgur.com/7kFjh2Y.gif)
+
 Figure 2 - Example of augmented reality hotspot activated by touch. 
 
 
