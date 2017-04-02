@@ -7,7 +7,8 @@ The goal of creating paper prototypes for testing with prospective users was to 
 
 In order to validate the mentioned features and functionalities, 12 different screens were sketched within the context of a tablet device in order for participants to successfully complete the tasks given. This included the designing and sketching of the following states of the experience;
 
-Home screen
+### Home screen
+![](https://github.com/neilies/inside-out/blob/master/photo/Home.jpeg)
 Find your way screen
 Wayfinding screen 1
 Wayfinding screen 2
